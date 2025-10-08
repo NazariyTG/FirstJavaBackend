@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" th:href="@{/main.css}">
+    <title>new post</title>
+
+</head>
+<body>
+<div th:fragment="header">
+    <div class="header">
+        <div class="logo"> <h1>LOGO</h1></div>
+        <div class="rightgroup">
+            <div class="about"><a href="/about">about</a></div>
+            <div class="newpost"><a href="/newpost"> new post</a></div>
+            <div class="myaccaunt"><a href="/">home</a></div>
+        </div>
+    </div>
+</div>
+
+<h1>New post</h1>
+<form action="/newpost" method="post">
+    <div class="form">
+        <input type="text" name="title" placeholder="Enter title"><br>
+        <input type="text" name="anons" placeholder="Enter anons"><br>
+        <textarea type="text" name="fullText" placeholder="Enter text"></textarea>
+
+        <button type="submit">Create</button>
+    </div>
+
+
+</form>
+
+
+</body>
+</html>

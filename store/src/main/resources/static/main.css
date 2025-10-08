@@ -1,0 +1,82 @@
+body {
+    font-size: 30px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+
+}
+.rightgroup{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+a {
+    margin: 10px;
+    color: black;
+    text-decoration: none;
+}
+a:hover {
+  color: gray;
+}
+
+.holder {
+    display: flex;
+    padding: 10px;
+}
+
+.card {
+
+    padding: 10px;
+    border-radius: 10px;
+    background-color: lightsalmon;
+    margin: 5px;
+    min-width: 180px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+
+}
+.submit {
+    padding: 5px;
+}
+
+input, textarea {
+    font-size: 16px;       /* розмір шрифту */
+    padding: 10px;         /* внутрішні відступи */
+    border: 1px solid #ccc; /* рамка */
+    border-radius: 5px;    /* закруглені кути */
+    width: 100%;           /* займати всю ширину контейнера */
+    box-sizing: border-box; /* враховує padding в ширині */
+    font-family: Arial, sans-serif;
+}
+
+/* Додатковий стиль для textarea */
+textarea {
+    resize: vertical; /* дозволяє змінювати висоту */
+    min-height: 100px; /* мінімальна висота */
+}
+
+
+button {
+    font-size: 16px;
+    padding: 10px 20px;
+    margin: 20px;
+    background-color: #4CAF50; /* зелений фон */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049; /* ефект при наведенні */
+}

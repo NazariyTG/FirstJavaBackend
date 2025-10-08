@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" th:href="@{/main.css}">
+    <title>Title</title>
+
+</head>
+<body>
+
+<div th:fragment="header">
+    <div class="header">
+        <div class="logo"> <h1>LOGO</h1></div>
+        <div class="rightgroup">
+            <div class="about"><a href="/about">about</a></div>
+            <div class="newpost"><a href="/newpost"> new post</a></div>
+            <div class="myaccaunt"><a href="/">home</a></div>
+        </div>
+    </div>
+</div>
+
+<div class="holder">
+    <div th:each="el : ${posts}" class="card">
+
+        <h2 th:text="${el.title}"></h2>
+        <p th:text="${el.views}"></p>
+        <a th:href="'details/' +${el.id}">More</a>
+
+    </div>
+</div>
+<p th:text="${title}"></p>
+</body>
+</html>
